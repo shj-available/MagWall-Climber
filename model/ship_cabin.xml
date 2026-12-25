@@ -1,0 +1,83 @@
+<mujoco model="ship_cabin">
+  <visual>
+    <global azimuth="65" elevation="-22" />
+  </visual>
+  <statistic center="-7.5 0 0.9" extent="12" />
+  <default>
+    <default class="cabin_steel">
+      <geom group="3" friction="0.65 0 0" condim="3" priority="1" solref="0.008 1" />
+    </default>
+  </default>
+  <asset>
+    <mesh name="cabin_cad" file="ship_cabin.obj" />
+    <!--Convex prisms for the two semicircular ends of each bulkhead opening.-->
+    <mesh name="cabin_opening_top_00" vertex="0.20005 0.1 -0.005 0.193135165 0.151763809 -0.005 0.193135165 0.9 -0.005 0.20005 0.9 -0.005 0.20005 0.1 0.005 0.193135165 0.151763809 0.005 0.193135165 0.9 0.005 0.20005 0.9 0.005" />
+    <mesh name="cabin_opening_top_01" vertex="0.193235165 0.151763809 -0.005 0.173155081 0.2 -0.005 0.173155081 0.9 -0.005 0.193235165 0.9 -0.005 0.193235165 0.151763809 0.005 0.173155081 0.2 0.005 0.173155081 0.9 0.005 0.193235165 0.9 0.005" />
+    <mesh name="cabin_opening_top_02" vertex="0.173255081 0.2 -0.005 0.141371356 0.241421356 -0.005 0.141371356 0.9 -0.005 0.173255081 0.9 -0.005 0.173255081 0.2 0.005 0.141371356 0.241421356 0.005 0.141371356 0.9 0.005 0.173255081 0.9 0.005" />
+    <mesh name="cabin_opening_top_03" vertex="0.141471356 0.241421356 -0.005 0.09995 0.273205081 -0.005 0.09995 0.9 -0.005 0.141471356 0.9 -0.005 0.141471356 0.241421356 0.005 0.09995 0.273205081 0.005 0.09995 0.9 0.005 0.141471356 0.9 0.005" />
+    <mesh name="cabin_opening_top_04" vertex="0.10005 0.273205081 -0.005 0.051713809 0.293185165 -0.005 0.051713809 0.9 -0.005 0.10005 0.9 -0.005 0.10005 0.273205081 0.005 0.051713809 0.293185165 0.005 0.051713809 0.9 0.005 0.10005 0.9 0.005" />
+    <mesh name="cabin_opening_top_05" vertex="0.051813809 0.293185165 -0.005 -5e-05 0.3 -0.005 -5e-05 0.9 -0.005 0.051813809 0.9 -0.005 0.051813809 0.293185165 0.005 -5e-05 0.3 0.005 -5e-05 0.9 0.005 0.051813809 0.9 0.005" />
+    <mesh name="cabin_opening_top_06" vertex="5e-05 0.3 -0.005 -0.051813809 0.293185165 -0.005 -0.051813809 0.9 -0.005 5e-05 0.9 -0.005 5e-05 0.3 0.005 -0.051813809 0.293185165 0.005 -0.051813809 0.9 0.005 5e-05 0.9 0.005" />
+    <mesh name="cabin_opening_top_07" vertex="-0.051713809 0.293185165 -0.005 -0.10005 0.273205081 -0.005 -0.10005 0.9 -0.005 -0.051713809 0.9 -0.005 -0.051713809 0.293185165 0.005 -0.10005 0.273205081 0.005 -0.10005 0.9 0.005 -0.051713809 0.9 0.005" />
+    <mesh name="cabin_opening_top_08" vertex="-0.09995 0.273205081 -0.005 -0.141471356 0.241421356 -0.005 -0.141471356 0.9 -0.005 -0.09995 0.9 -0.005 -0.09995 0.273205081 0.005 -0.141471356 0.241421356 0.005 -0.141471356 0.9 0.005 -0.09995 0.9 0.005" />
+    <mesh name="cabin_opening_top_09" vertex="-0.141371356 0.241421356 -0.005 -0.173255081 0.2 -0.005 -0.173255081 0.9 -0.005 -0.141371356 0.9 -0.005 -0.141371356 0.241421356 0.005 -0.173255081 0.2 0.005 -0.173255081 0.9 0.005 -0.141371356 0.9 0.005" />
+    <mesh name="cabin_opening_top_10" vertex="-0.173155081 0.2 -0.005 -0.193235165 0.151763809 -0.005 -0.193235165 0.9 -0.005 -0.173155081 0.9 -0.005 -0.173155081 0.2 0.005 -0.193235165 0.151763809 0.005 -0.193235165 0.9 0.005 -0.173155081 0.9 0.005" />
+    <mesh name="cabin_opening_top_11" vertex="-0.193135165 0.151763809 -0.005 -0.20005 0.1 -0.005 -0.20005 0.9 -0.005 -0.193135165 0.9 -0.005 -0.193135165 0.151763809 0.005 -0.20005 0.1 0.005 -0.20005 0.9 0.005 -0.193135165 0.9 0.005" />
+    <mesh name="cabin_opening_bottom_00" vertex="0.20005 -0.1 -0.005 0.193135165 -0.151763809 -0.005 0.193135165 -0.9 -0.005 0.20005 -0.9 -0.005 0.20005 -0.1 0.005 0.193135165 -0.151763809 0.005 0.193135165 -0.9 0.005 0.20005 -0.9 0.005" />
+    <mesh name="cabin_opening_bottom_01" vertex="0.193235165 -0.151763809 -0.005 0.173155081 -0.2 -0.005 0.173155081 -0.9 -0.005 0.193235165 -0.9 -0.005 0.193235165 -0.151763809 0.005 0.173155081 -0.2 0.005 0.173155081 -0.9 0.005 0.193235165 -0.9 0.005" />
+    <mesh name="cabin_opening_bottom_02" vertex="0.173255081 -0.2 -0.005 0.141371356 -0.241421356 -0.005 0.141371356 -0.9 -0.005 0.173255081 -0.9 -0.005 0.173255081 -0.2 0.005 0.141371356 -0.241421356 0.005 0.141371356 -0.9 0.005 0.173255081 -0.9 0.005" />
+    <mesh name="cabin_opening_bottom_03" vertex="0.141471356 -0.241421356 -0.005 0.09995 -0.273205081 -0.005 0.09995 -0.9 -0.005 0.141471356 -0.9 -0.005 0.141471356 -0.241421356 0.005 0.09995 -0.273205081 0.005 0.09995 -0.9 0.005 0.141471356 -0.9 0.005" />
+    <mesh name="cabin_opening_bottom_04" vertex="0.10005 -0.273205081 -0.005 0.051713809 -0.293185165 -0.005 0.051713809 -0.9 -0.005 0.10005 -0.9 -0.005 0.10005 -0.273205081 0.005 0.051713809 -0.293185165 0.005 0.051713809 -0.9 0.005 0.10005 -0.9 0.005" />
+    <mesh name="cabin_opening_bottom_05" vertex="0.051813809 -0.293185165 -0.005 -5e-05 -0.3 -0.005 -5e-05 -0.9 -0.005 0.051813809 -0.9 -0.005 0.051813809 -0.293185165 0.005 -5e-05 -0.3 0.005 -5e-05 -0.9 0.005 0.051813809 -0.9 0.005" />
+    <mesh name="cabin_opening_bottom_06" vertex="5e-05 -0.3 -0.005 -0.051813809 -0.293185165 -0.005 -0.051813809 -0.9 -0.005 5e-05 -0.9 -0.005 5e-05 -0.3 0.005 -0.051813809 -0.293185165 0.005 -0.051813809 -0.9 0.005 5e-05 -0.9 0.005" />
+    <mesh name="cabin_opening_bottom_07" vertex="-0.051713809 -0.293185165 -0.005 -0.10005 -0.273205081 -0.005 -0.10005 -0.9 -0.005 -0.051713809 -0.9 -0.005 -0.051713809 -0.293185165 0.005 -0.10005 -0.273205081 0.005 -0.10005 -0.9 0.005 -0.051713809 -0.9 0.005" />
+    <mesh name="cabin_opening_bottom_08" vertex="-0.09995 -0.273205081 -0.005 -0.141471356 -0.241421356 -0.005 -0.141471356 -0.9 -0.005 -0.09995 -0.9 -0.005 -0.09995 -0.273205081 0.005 -0.141471356 -0.241421356 0.005 -0.141471356 -0.9 0.005 -0.09995 -0.9 0.005" />
+    <mesh name="cabin_opening_bottom_09" vertex="-0.141371356 -0.241421356 -0.005 -0.173255081 -0.2 -0.005 -0.173255081 -0.9 -0.005 -0.141371356 -0.9 -0.005 -0.141371356 -0.241421356 0.005 -0.173255081 -0.2 0.005 -0.173255081 -0.9 0.005 -0.141371356 -0.9 0.005" />
+    <mesh name="cabin_opening_bottom_10" vertex="-0.173155081 -0.2 -0.005 -0.193235165 -0.151763809 -0.005 -0.193235165 -0.9 -0.005 -0.173155081 -0.9 -0.005 -0.173155081 -0.2 0.005 -0.193235165 -0.151763809 0.005 -0.193235165 -0.9 0.005 -0.173155081 -0.9 0.005" />
+    <mesh name="cabin_opening_bottom_11" vertex="-0.193135165 -0.151763809 -0.005 -0.20005 -0.1 -0.005 -0.20005 -0.9 -0.005 -0.193135165 -0.9 -0.005 -0.193135165 -0.151763809 0.005 -0.20005 -0.1 0.005 -0.20005 -0.9 0.005 -0.193135165 -0.9 0.005" />
+  </asset>
+  <worldbody>
+    <!-- CAD +Z runs along world +X. The CAD -Y wall is the floor at world Z=0. -->
+    <frame pos="0 0 0.9" xyaxes="0 1 0 0 0 1">
+      <light name="cabin_fill" directional="true" castshadow="false" dir="1 -0.6 -0.35" ambient="0.20 0.20 0.20" diffuse="0.65 0.65 0.65" />
+      <geom name="cabin_visual" type="mesh" mesh="cabin_cad" contype="0" conaffinity="0" rgba="0.44 0.52 0.59 1" />
+      <geom name="cabin_side_wall" type="box" pos="0.5075 0 -7.5" size="0.0075 0.915 7.5" class="cabin_steel" />
+      <geom name="steel_plate" type="box" pos="0 -0.9075 -7.5" xyaxes="0 -1 0 1 0 0" size="0.0075 0.5 7.5" class="cabin_steel" />
+      <geom name="cabin_ceiling" type="box" pos="0 0.9075 -7.5" size="0.5 0.0075 7.5" class="cabin_steel" />
+      <site name="ship_start" pos="0 -0.9 -8.495" size="0.01" group="5" />
+      <!--Five 10 mm bulkheads. The 0.4 m by 0.6 m opening is approximated by 24 arc segments.-->
+      <replicate count="5" offset="0 0 -3" sep="_">
+        <geom name="cabin_bulkhead_left" type="box" pos="-0.35 0 -0.995" size="0.15 0.9 0.005" class="cabin_steel" />
+        <geom name="cabin_bulkhead_right" type="box" pos="0.35 0 -0.995" size="0.15 0.9 0.005" class="cabin_steel" />
+        <geom name="cabin_opening_top_00" type="mesh" mesh="cabin_opening_top_00" pos="0 0 -0.995" class="cabin_steel" />
+        <geom name="cabin_opening_top_01" type="mesh" mesh="cabin_opening_top_01" pos="0 0 -0.995" class="cabin_steel" />
+        <geom name="cabin_opening_top_02" type="mesh" mesh="cabin_opening_top_02" pos="0 0 -0.995" class="cabin_steel" />
+        <geom name="cabin_opening_top_03" type="mesh" mesh="cabin_opening_top_03" pos="0 0 -0.995" class="cabin_steel" />
+        <geom name="cabin_opening_top_04" type="mesh" mesh="cabin_opening_top_04" pos="0 0 -0.995" class="cabin_steel" />
+        <geom name="cabin_opening_top_05" type="mesh" mesh="cabin_opening_top_05" pos="0 0 -0.995" class="cabin_steel" />
+        <geom name="cabin_opening_top_06" type="mesh" mesh="cabin_opening_top_06" pos="0 0 -0.995" class="cabin_steel" />
+        <geom name="cabin_opening_top_07" type="mesh" mesh="cabin_opening_top_07" pos="0 0 -0.995" class="cabin_steel" />
+        <geom name="cabin_opening_top_08" type="mesh" mesh="cabin_opening_top_08" pos="0 0 -0.995" class="cabin_steel" />
+        <geom name="cabin_opening_top_09" type="mesh" mesh="cabin_opening_top_09" pos="0 0 -0.995" class="cabin_steel" />
+        <geom name="cabin_opening_top_10" type="mesh" mesh="cabin_opening_top_10" pos="0 0 -0.995" class="cabin_steel" />
+        <geom name="cabin_opening_top_11" type="mesh" mesh="cabin_opening_top_11" pos="0 0 -0.995" class="cabin_steel" />
+        <geom name="cabin_opening_bottom_00" type="mesh" mesh="cabin_opening_bottom_00" pos="0 0 -0.995" class="cabin_steel" />
+        <geom name="cabin_opening_bottom_01" type="mesh" mesh="cabin_opening_bottom_01" pos="0 0 -0.995" class="cabin_steel" />
+        <geom name="cabin_opening_bottom_02" type="mesh" mesh="cabin_opening_bottom_02" pos="0 0 -0.995" class="cabin_steel" />
+        <geom name="cabin_opening_bottom_03" type="mesh" mesh="cabin_opening_bottom_03" pos="0 0 -0.995" class="cabin_steel" />
+        <geom name="cabin_opening_bottom_04" type="mesh" mesh="cabin_opening_bottom_04" pos="0 0 -0.995" class="cabin_steel" />
+        <geom name="cabin_opening_bottom_05" type="mesh" mesh="cabin_opening_bottom_05" pos="0 0 -0.995" class="cabin_steel" />
+        <geom name="cabin_opening_bottom_06" type="mesh" mesh="cabin_opening_bottom_06" pos="0 0 -0.995" class="cabin_steel" />
+        <geom name="cabin_opening_bottom_07" type="mesh" mesh="cabin_opening_bottom_07" pos="0 0 -0.995" class="cabin_steel" />
+        <geom name="cabin_opening_bottom_08" type="mesh" mesh="cabin_opening_bottom_08" pos="0 0 -0.995" class="cabin_steel" />
+        <geom name="cabin_opening_bottom_09" type="mesh" mesh="cabin_opening_bottom_09" pos="0 0 -0.995" class="cabin_steel" />
+        <geom name="cabin_opening_bottom_10" type="mesh" mesh="cabin_opening_bottom_10" pos="0 0 -0.995" class="cabin_steel" />
+        <geom name="cabin_opening_bottom_11" type="mesh" mesh="cabin_opening_bottom_11" pos="0 0 -0.995" class="cabin_steel" />
+      </replicate>
+      <!-- Only the three middle bulkheads carry a lower stiffener. -->
+      <replicate count="3" offset="0 0 -3" sep="_">
+        <geom name="cabin_stiffener" type="box" pos="0 -0.324 -4.05" size="0.19 0.0025 0.05" class="cabin_steel" group="5" />
+      </replicate>
+    </frame>
+  </worldbody>
+</mujoco>

@@ -1,0 +1,1240 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="drilling_robot_v6_3d">
+  <!--V6 3D kinematic model. SI. XY motion plane, Z transverse. B1 root. Track envelope 370 mm; specified overall 380 mm unmodeled 10 mm. Magnetic and drive references are massless; frame/track masses include hardware. Not a validated physics model.-->
+  <material name="blue">
+    <color rgba="0.075 0.17 0.43 1" />
+  </material>
+  <material name="track">
+    <color rgba="0.19 0.20 0.22 1" />
+  </material>
+  <material name="hub">
+    <color rgba="0.45 0.48 0.52 1" />
+  </material>
+  <link name="B1_frame">
+    <inertial>
+      <origin xyz="-0.02544 0.0071 0.00932" rpy="0 0 0" />
+      <mass value="7.73262" />
+      <inertia ixx="0.05469702823" iyy="0.08883765845" izz="0.06625971379" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="0.004027724101 0.006862462691 -0.135" rpy="0 0 1.040049181" />
+      <geometry>
+        <box size="0.01591426475 0.03 0.03" />
+      </geometry>
+      <material name="blue" />
+    </visual>
+    <visual>
+      <origin xyz="0 0 -0.135" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.015" length="0.03" />
+      </geometry>
+      <material name="blue" />
+    </visual>
+    <visual>
+      <origin xyz="0.008055448202 0.01372492538 -0.135" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.015" length="0.03" />
+      </geometry>
+      <material name="blue" />
+    </visual>
+    <visual>
+      <origin xyz="-0.06261956274 0.06797452912 -0.135" rpy="0 0 2.486927131" />
+      <geometry>
+        <box size="0.1781906471 0.03 0.03" />
+      </geometry>
+      <material name="blue" />
+    </visual>
+    <visual>
+      <origin xyz="0.008055448202 0.01372492538 -0.135" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.015" length="0.03" />
+      </geometry>
+      <material name="blue" />
+    </visual>
+    <visual>
+      <origin xyz="-0.1332945737 0.1222241329 -0.135" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.015" length="0.03" />
+      </geometry>
+      <material name="blue" />
+    </visual>
+    <visual>
+      <origin xyz="-0.1976472868 0.06111206643 -0.135" rpy="0 0 -2.382017884" />
+      <geometry>
+        <box size="0.1774931701 0.03 0.03" />
+      </geometry>
+      <material name="blue" />
+    </visual>
+    <visual>
+      <origin xyz="-0.1332945737 0.1222241329 -0.135" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.015" length="0.03" />
+      </geometry>
+      <material name="blue" />
+    </visual>
+    <visual>
+      <origin xyz="-0.262 0 -0.135" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.015" length="0.03" />
+      </geometry>
+      <material name="blue" />
+    </visual>
+    <visual>
+      <origin xyz="0 0 -0.135" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.05" length="0.03" />
+      </geometry>
+      <material name="blue" />
+    </visual>
+    <visual>
+      <origin xyz="-0.262 0 -0.135" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0186" length="0.03" />
+      </geometry>
+      <material name="blue" />
+    </visual>
+    <collision>
+      <origin xyz="0.004027724101 0.006862462691 -0.135" rpy="0 0 1.040049181" />
+      <geometry>
+        <box size="0.01591426475 0.03 0.03" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0 0 -0.135" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.015" length="0.03" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.008055448202 0.01372492538 -0.135" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.015" length="0.03" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.06261956274 0.06797452912 -0.135" rpy="0 0 2.486927131" />
+      <geometry>
+        <box size="0.1781906471 0.03 0.03" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.008055448202 0.01372492538 -0.135" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.015" length="0.03" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.1332945737 0.1222241329 -0.135" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.015" length="0.03" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.1976472868 0.06111206643 -0.135" rpy="0 0 -2.382017884" />
+      <geometry>
+        <box size="0.1774931701 0.03 0.03" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.1332945737 0.1222241329 -0.135" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.015" length="0.03" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.262 0 -0.135" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.015" length="0.03" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0 0 -0.135" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.05" length="0.03" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.262 0 -0.135" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0186" length="0.03" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.004027724101 0.006862462691 0.135" rpy="0 0 1.040049181" />
+      <geometry>
+        <box size="0.01591426475 0.03 0.03" />
+      </geometry>
+      <material name="blue" />
+    </visual>
+    <visual>
+      <origin xyz="0 0 0.135" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.015" length="0.03" />
+      </geometry>
+      <material name="blue" />
+    </visual>
+    <visual>
+      <origin xyz="0.008055448202 0.01372492538 0.135" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.015" length="0.03" />
+      </geometry>
+      <material name="blue" />
+    </visual>
+    <visual>
+      <origin xyz="-0.06261956274 0.06797452912 0.135" rpy="0 0 2.486927131" />
+      <geometry>
+        <box size="0.1781906471 0.03 0.03" />
+      </geometry>
+      <material name="blue" />
+    </visual>
+    <visual>
+      <origin xyz="0.008055448202 0.01372492538 0.135" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.015" length="0.03" />
+      </geometry>
+      <material name="blue" />
+    </visual>
+    <visual>
+      <origin xyz="-0.1332945737 0.1222241329 0.135" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.015" length="0.03" />
+      </geometry>
+      <material name="blue" />
+    </visual>
+    <visual>
+      <origin xyz="-0.1976472868 0.06111206643 0.135" rpy="0 0 -2.382017884" />
+      <geometry>
+        <box size="0.1774931701 0.03 0.03" />
+      </geometry>
+      <material name="blue" />
+    </visual>
+    <visual>
+      <origin xyz="-0.1332945737 0.1222241329 0.135" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.015" length="0.03" />
+      </geometry>
+      <material name="blue" />
+    </visual>
+    <visual>
+      <origin xyz="-0.262 0 0.135" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.015" length="0.03" />
+      </geometry>
+      <material name="blue" />
+    </visual>
+    <visual>
+      <origin xyz="0 0 0.135" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.05" length="0.03" />
+      </geometry>
+      <material name="blue" />
+    </visual>
+    <visual>
+      <origin xyz="-0.262 0 0.135" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0186" length="0.03" />
+      </geometry>
+      <material name="blue" />
+    </visual>
+    <collision>
+      <origin xyz="0.004027724101 0.006862462691 0.135" rpy="0 0 1.040049181" />
+      <geometry>
+        <box size="0.01591426475 0.03 0.03" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0 0 0.135" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.015" length="0.03" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.008055448202 0.01372492538 0.135" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.015" length="0.03" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.06261956274 0.06797452912 0.135" rpy="0 0 2.486927131" />
+      <geometry>
+        <box size="0.1781906471 0.03 0.03" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.008055448202 0.01372492538 0.135" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.015" length="0.03" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.1332945737 0.1222241329 0.135" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.015" length="0.03" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.1976472868 0.06111206643 0.135" rpy="0 0 -2.382017884" />
+      <geometry>
+        <box size="0.1774931701 0.03 0.03" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.1332945737 0.1222241329 0.135" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.015" length="0.03" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.262 0 0.135" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.015" length="0.03" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0 0 0.135" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.05" length="0.03" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.262 0 0.135" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0186" length="0.03" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.015" length="0.3" />
+      </geometry>
+      <material name="blue" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.015" length="0.3" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.262 0 0" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.015" length="0.3" />
+      </geometry>
+      <material name="blue" />
+    </visual>
+    <collision>
+      <origin xyz="-0.262 0 0" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.015" length="0.3" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.1332945737 0.1222241329 0" rpy="0 0 0" />
+      <geometry>
+        <box size="0.03 0.03 0.30" />
+      </geometry>
+      <material name="blue" />
+    </visual>
+    <collision>
+      <origin xyz="-0.1332945737 0.1222241329 0" rpy="0 0 0" />
+      <geometry>
+        <box size="0.03 0.03 0.30" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="B2_frame">
+    <inertial>
+      <origin xyz="0.23342 0.00467 0.00933" rpy="0 0 0" />
+      <mass value="7.69684" />
+      <inertia ixx="0.05854309956" iyy="0.09307136998" izz="0.06961929635" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="0.2660277241 -0.006862462691 -0.135" rpy="0 0 -1.040049181" />
+      <geometry>
+        <box size="0.01591426475 0.03 0.03" />
+      </geometry>
+      <material name="blue" />
+    </visual>
+    <visual>
+      <origin xyz="0.262 0 -0.135" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.015" length="0.03" />
+      </geometry>
+      <material name="blue" />
+    </visual>
+    <visual>
+      <origin xyz="0.2700554482 -0.01372492538 -0.135" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.015" length="0.03" />
+      </geometry>
+      <material name="blue" />
+    </visual>
+    <visual>
+      <origin xyz="0.1993804373 -0.06797452912 -0.135" rpy="0 0 -2.486927131" />
+      <geometry>
+        <box size="0.1781906471 0.03 0.03" />
+      </geometry>
+      <material name="blue" />
+    </visual>
+    <visual>
+      <origin xyz="0.2700554482 -0.01372492538 -0.135" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.015" length="0.03" />
+      </geometry>
+      <material name="blue" />
+    </visual>
+    <visual>
+      <origin xyz="0.1287054263 -0.1222241329 -0.135" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.015" length="0.03" />
+      </geometry>
+      <material name="blue" />
+    </visual>
+    <visual>
+      <origin xyz="0.06435271316 -0.06111206643 -0.135" rpy="0 0 2.382017884" />
+      <geometry>
+        <box size="0.1774931701 0.03 0.03" />
+      </geometry>
+      <material name="blue" />
+    </visual>
+    <visual>
+      <origin xyz="0.1287054263 -0.1222241329 -0.135" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.015" length="0.03" />
+      </geometry>
+      <material name="blue" />
+    </visual>
+    <visual>
+      <origin xyz="0 0 -0.135" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.015" length="0.03" />
+      </geometry>
+      <material name="blue" />
+    </visual>
+    <visual>
+      <origin xyz="0.262 0 -0.135" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.05" length="0.03" />
+      </geometry>
+      <material name="blue" />
+    </visual>
+    <visual>
+      <origin xyz="0 0 -0.135" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0186" length="0.03" />
+      </geometry>
+      <material name="blue" />
+    </visual>
+    <collision>
+      <origin xyz="0.2660277241 -0.006862462691 -0.135" rpy="0 0 -1.040049181" />
+      <geometry>
+        <box size="0.01591426475 0.03 0.03" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.262 0 -0.135" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.015" length="0.03" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.2700554482 -0.01372492538 -0.135" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.015" length="0.03" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.1993804373 -0.06797452912 -0.135" rpy="0 0 -2.486927131" />
+      <geometry>
+        <box size="0.1781906471 0.03 0.03" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.2700554482 -0.01372492538 -0.135" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.015" length="0.03" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.1287054263 -0.1222241329 -0.135" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.015" length="0.03" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.06435271316 -0.06111206643 -0.135" rpy="0 0 2.382017884" />
+      <geometry>
+        <box size="0.1774931701 0.03 0.03" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.1287054263 -0.1222241329 -0.135" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.015" length="0.03" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0 0 -0.135" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.015" length="0.03" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.262 0 -0.135" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.05" length="0.03" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0 0 -0.135" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0186" length="0.03" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.2660277241 -0.006862462691 0.135" rpy="0 0 -1.040049181" />
+      <geometry>
+        <box size="0.01591426475 0.03 0.03" />
+      </geometry>
+      <material name="blue" />
+    </visual>
+    <visual>
+      <origin xyz="0.262 0 0.135" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.015" length="0.03" />
+      </geometry>
+      <material name="blue" />
+    </visual>
+    <visual>
+      <origin xyz="0.2700554482 -0.01372492538 0.135" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.015" length="0.03" />
+      </geometry>
+      <material name="blue" />
+    </visual>
+    <visual>
+      <origin xyz="0.1993804373 -0.06797452912 0.135" rpy="0 0 -2.486927131" />
+      <geometry>
+        <box size="0.1781906471 0.03 0.03" />
+      </geometry>
+      <material name="blue" />
+    </visual>
+    <visual>
+      <origin xyz="0.2700554482 -0.01372492538 0.135" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.015" length="0.03" />
+      </geometry>
+      <material name="blue" />
+    </visual>
+    <visual>
+      <origin xyz="0.1287054263 -0.1222241329 0.135" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.015" length="0.03" />
+      </geometry>
+      <material name="blue" />
+    </visual>
+    <visual>
+      <origin xyz="0.06435271316 -0.06111206643 0.135" rpy="0 0 2.382017884" />
+      <geometry>
+        <box size="0.1774931701 0.03 0.03" />
+      </geometry>
+      <material name="blue" />
+    </visual>
+    <visual>
+      <origin xyz="0.1287054263 -0.1222241329 0.135" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.015" length="0.03" />
+      </geometry>
+      <material name="blue" />
+    </visual>
+    <visual>
+      <origin xyz="0 0 0.135" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.015" length="0.03" />
+      </geometry>
+      <material name="blue" />
+    </visual>
+    <visual>
+      <origin xyz="0.262 0 0.135" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.05" length="0.03" />
+      </geometry>
+      <material name="blue" />
+    </visual>
+    <visual>
+      <origin xyz="0 0 0.135" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0186" length="0.03" />
+      </geometry>
+      <material name="blue" />
+    </visual>
+    <collision>
+      <origin xyz="0.2660277241 -0.006862462691 0.135" rpy="0 0 -1.040049181" />
+      <geometry>
+        <box size="0.01591426475 0.03 0.03" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.262 0 0.135" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.015" length="0.03" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.2700554482 -0.01372492538 0.135" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.015" length="0.03" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.1993804373 -0.06797452912 0.135" rpy="0 0 -2.486927131" />
+      <geometry>
+        <box size="0.1781906471 0.03 0.03" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.2700554482 -0.01372492538 0.135" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.015" length="0.03" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.1287054263 -0.1222241329 0.135" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.015" length="0.03" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.06435271316 -0.06111206643 0.135" rpy="0 0 2.382017884" />
+      <geometry>
+        <box size="0.1774931701 0.03 0.03" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.1287054263 -0.1222241329 0.135" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.015" length="0.03" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0 0 0.135" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.015" length="0.03" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.262 0 0.135" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.05" length="0.03" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0 0 0.135" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0186" length="0.03" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.262 0 0" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.015" length="0.3" />
+      </geometry>
+      <material name="blue" />
+    </visual>
+    <collision>
+      <origin xyz="0.262 0 0" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.015" length="0.3" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.015" length="0.3" />
+      </geometry>
+      <material name="blue" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.015" length="0.3" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.1287054263 -0.1222241329 0" rpy="0 0 0" />
+      <geometry>
+        <box size="0.03 0.03 0.30" />
+      </geometry>
+      <material name="blue" />
+    </visual>
+    <collision>
+      <origin xyz="0.1287054263 -0.1222241329 0" rpy="0 0 0" />
+      <geometry>
+        <box size="0.03 0.03 0.30" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="rear_L_track">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.65051" />
+      <inertia ixx="0.00228290488" iyy="0.00227989996" izz="0.00439058487" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="-0.06737787643 0.03890063509 0" rpy="0 0 -2.094395102" />
+      <geometry>
+        <box size="0.15 0.004 0.03" />
+      </geometry>
+      <material name="track" />
+    </visual>
+    <visual>
+      <origin xyz="0 -0.07780127019 0" rpy="0 0 0" />
+      <geometry>
+        <box size="0.15 0.004 0.03" />
+      </geometry>
+      <material name="track" />
+    </visual>
+    <visual>
+      <origin xyz="0.06737787643 0.03890063509 0" rpy="0 0 2.094395102" />
+      <geometry>
+        <box size="0.15 0.004 0.03" />
+      </geometry>
+      <material name="track" />
+    </visual>
+    <visual>
+      <origin xyz="0 0.08660254038 0" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0365" length="0.03" />
+      </geometry>
+      <material name="track" />
+    </visual>
+    <visual>
+      <origin xyz="-0.075 -0.04330127019 0" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0365" length="0.03" />
+      </geometry>
+      <material name="track" />
+    </visual>
+    <visual>
+      <origin xyz="0.075 -0.04330127019 0" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0365" length="0.03" />
+      </geometry>
+      <material name="track" />
+    </visual>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.013" length="0.03" />
+      </geometry>
+      <material name="hub" />
+    </visual>
+    <collision>
+      <origin xyz="-0.06737787643 0.03890063509 0" rpy="0 0 -2.094395102" />
+      <geometry>
+        <box size="0.15 0.004 0.03" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0 -0.07780127019 0" rpy="0 0 0" />
+      <geometry>
+        <box size="0.15 0.004 0.03" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.06737787643 0.03890063509 0" rpy="0 0 2.094395102" />
+      <geometry>
+        <box size="0.15 0.004 0.03" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0 0.08660254038 0" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0365" length="0.03" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.075 -0.04330127019 0" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0365" length="0.03" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.075 -0.04330127019 0" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0365" length="0.03" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.013" length="0.03" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 -0.025 0" rpy="0 0 0" />
+      <geometry>
+        <box size="0.115 0.060 0.026" />
+      </geometry>
+      <material name="hub" />
+    </visual>
+  </link>
+  <link name="rear_L_drive_reference">
+    <visual>
+      <origin xyz="0.012 0 0.016" rpy="0 0 0" />
+      <geometry>
+        <box size="0.012 0.005 0.001" />
+      </geometry>
+      <material name="blue" />
+    </visual>
+  </link>
+  <link name="rear_R_track">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.65051" />
+      <inertia ixx="0.00228290488" iyy="0.00227989996" izz="0.00439058487" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="-0.06737787643 0.03890063509 0" rpy="0 0 -2.094395102" />
+      <geometry>
+        <box size="0.15 0.004 0.03" />
+      </geometry>
+      <material name="track" />
+    </visual>
+    <visual>
+      <origin xyz="0 -0.07780127019 0" rpy="0 0 0" />
+      <geometry>
+        <box size="0.15 0.004 0.03" />
+      </geometry>
+      <material name="track" />
+    </visual>
+    <visual>
+      <origin xyz="0.06737787643 0.03890063509 0" rpy="0 0 2.094395102" />
+      <geometry>
+        <box size="0.15 0.004 0.03" />
+      </geometry>
+      <material name="track" />
+    </visual>
+    <visual>
+      <origin xyz="0 0.08660254038 0" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0365" length="0.03" />
+      </geometry>
+      <material name="track" />
+    </visual>
+    <visual>
+      <origin xyz="-0.075 -0.04330127019 0" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0365" length="0.03" />
+      </geometry>
+      <material name="track" />
+    </visual>
+    <visual>
+      <origin xyz="0.075 -0.04330127019 0" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0365" length="0.03" />
+      </geometry>
+      <material name="track" />
+    </visual>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.013" length="0.03" />
+      </geometry>
+      <material name="hub" />
+    </visual>
+    <collision>
+      <origin xyz="-0.06737787643 0.03890063509 0" rpy="0 0 -2.094395102" />
+      <geometry>
+        <box size="0.15 0.004 0.03" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0 -0.07780127019 0" rpy="0 0 0" />
+      <geometry>
+        <box size="0.15 0.004 0.03" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.06737787643 0.03890063509 0" rpy="0 0 2.094395102" />
+      <geometry>
+        <box size="0.15 0.004 0.03" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0 0.08660254038 0" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0365" length="0.03" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.075 -0.04330127019 0" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0365" length="0.03" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.075 -0.04330127019 0" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0365" length="0.03" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.013" length="0.03" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 -0.025 0" rpy="0 0 0" />
+      <geometry>
+        <box size="0.115 0.060 0.026" />
+      </geometry>
+      <material name="hub" />
+    </visual>
+  </link>
+  <link name="rear_R_drive_reference">
+    <visual>
+      <origin xyz="0.012 0 -0.016" rpy="0 0 0" />
+      <geometry>
+        <box size="0.012 0.005 0.001" />
+      </geometry>
+      <material name="blue" />
+    </visual>
+  </link>
+  <link name="front_L_track">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.65051" />
+      <inertia ixx="0.00228290488" iyy="0.00227989996" izz="0.00439058487" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="-0.06737787643 0.03890063509 0" rpy="0 0 -2.094395102" />
+      <geometry>
+        <box size="0.15 0.004 0.03" />
+      </geometry>
+      <material name="track" />
+    </visual>
+    <visual>
+      <origin xyz="0 -0.07780127019 0" rpy="0 0 0" />
+      <geometry>
+        <box size="0.15 0.004 0.03" />
+      </geometry>
+      <material name="track" />
+    </visual>
+    <visual>
+      <origin xyz="0.06737787643 0.03890063509 0" rpy="0 0 2.094395102" />
+      <geometry>
+        <box size="0.15 0.004 0.03" />
+      </geometry>
+      <material name="track" />
+    </visual>
+    <visual>
+      <origin xyz="0 0.08660254038 0" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0365" length="0.03" />
+      </geometry>
+      <material name="track" />
+    </visual>
+    <visual>
+      <origin xyz="-0.075 -0.04330127019 0" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0365" length="0.03" />
+      </geometry>
+      <material name="track" />
+    </visual>
+    <visual>
+      <origin xyz="0.075 -0.04330127019 0" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0365" length="0.03" />
+      </geometry>
+      <material name="track" />
+    </visual>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.013" length="0.03" />
+      </geometry>
+      <material name="hub" />
+    </visual>
+    <collision>
+      <origin xyz="-0.06737787643 0.03890063509 0" rpy="0 0 -2.094395102" />
+      <geometry>
+        <box size="0.15 0.004 0.03" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0 -0.07780127019 0" rpy="0 0 0" />
+      <geometry>
+        <box size="0.15 0.004 0.03" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.06737787643 0.03890063509 0" rpy="0 0 2.094395102" />
+      <geometry>
+        <box size="0.15 0.004 0.03" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0 0.08660254038 0" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0365" length="0.03" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.075 -0.04330127019 0" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0365" length="0.03" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.075 -0.04330127019 0" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0365" length="0.03" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.013" length="0.03" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 -0.025 0" rpy="0 0 0" />
+      <geometry>
+        <box size="0.115 0.060 0.026" />
+      </geometry>
+      <material name="hub" />
+    </visual>
+  </link>
+  <link name="front_L_drive_reference">
+    <visual>
+      <origin xyz="0.012 0 0.016" rpy="0 0 0" />
+      <geometry>
+        <box size="0.012 0.005 0.001" />
+      </geometry>
+      <material name="blue" />
+    </visual>
+  </link>
+  <link name="front_R_track">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.65051" />
+      <inertia ixx="0.00228290488" iyy="0.00227989996" izz="0.00439058487" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="-0.06737787643 0.03890063509 0" rpy="0 0 -2.094395102" />
+      <geometry>
+        <box size="0.15 0.004 0.03" />
+      </geometry>
+      <material name="track" />
+    </visual>
+    <visual>
+      <origin xyz="0 -0.07780127019 0" rpy="0 0 0" />
+      <geometry>
+        <box size="0.15 0.004 0.03" />
+      </geometry>
+      <material name="track" />
+    </visual>
+    <visual>
+      <origin xyz="0.06737787643 0.03890063509 0" rpy="0 0 2.094395102" />
+      <geometry>
+        <box size="0.15 0.004 0.03" />
+      </geometry>
+      <material name="track" />
+    </visual>
+    <visual>
+      <origin xyz="0 0.08660254038 0" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0365" length="0.03" />
+      </geometry>
+      <material name="track" />
+    </visual>
+    <visual>
+      <origin xyz="-0.075 -0.04330127019 0" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0365" length="0.03" />
+      </geometry>
+      <material name="track" />
+    </visual>
+    <visual>
+      <origin xyz="0.075 -0.04330127019 0" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0365" length="0.03" />
+      </geometry>
+      <material name="track" />
+    </visual>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.013" length="0.03" />
+      </geometry>
+      <material name="hub" />
+    </visual>
+    <collision>
+      <origin xyz="-0.06737787643 0.03890063509 0" rpy="0 0 -2.094395102" />
+      <geometry>
+        <box size="0.15 0.004 0.03" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0 -0.07780127019 0" rpy="0 0 0" />
+      <geometry>
+        <box size="0.15 0.004 0.03" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.06737787643 0.03890063509 0" rpy="0 0 2.094395102" />
+      <geometry>
+        <box size="0.15 0.004 0.03" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0 0.08660254038 0" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0365" length="0.03" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.075 -0.04330127019 0" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0365" length="0.03" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.075 -0.04330127019 0" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0365" length="0.03" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.013" length="0.03" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 -0.025 0" rpy="0 0 0" />
+      <geometry>
+        <box size="0.115 0.060 0.026" />
+      </geometry>
+      <material name="hub" />
+    </visual>
+  </link>
+  <link name="front_R_drive_reference">
+    <visual>
+      <origin xyz="0.012 0 -0.016" rpy="0 0 0" />
+      <geometry>
+        <box size="0.012 0.005 0.001" />
+      </geometry>
+      <material name="blue" />
+    </visual>
+  </link>
+  <link name="rear_magnet_switch_reference">
+    <visual>
+      <origin xyz="0.0175 0 0" rpy="0 0 0" />
+      <geometry>
+        <box size="0.035 0.008 0.008" />
+      </geometry>
+      <material name="hub" />
+    </visual>
+  </link>
+  <link name="front_magnet_switch_reference">
+    <visual>
+      <origin xyz="0.0175 0 0" rpy="0 0 0" />
+      <geometry>
+        <box size="0.035 0.008 0.008" />
+      </geometry>
+      <material name="hub" />
+    </visual>
+  </link>
+  <link name="actuator_B_anchor" />
+  <link name="actuator_A_anchor" />
+  <joint name="J1L" type="revolute">
+    <origin xyz="0 0 0.17" rpy="0 0 0.785398163397" />
+    <parent link="B1_frame" />
+    <child link="rear_L_track" />
+    <axis xyz="0 0 1" />
+    <limit effort="1000" velocity="10" lower="-3.141592653589793" upper="3.141592653589793" />
+  </joint>
+  <joint name="J1R" type="revolute">
+    <origin xyz="0 0 -0.17" rpy="0 0 0.785398163397" />
+    <parent link="B1_frame" />
+    <child link="rear_R_track" />
+    <axis xyz="0 0 1" />
+    <limit effort="1000" velocity="10" lower="-3.141592653589793" upper="3.141592653589793" />
+  </joint>
+  <joint name="J2" type="revolute">
+    <origin xyz="-0.262 0 0" rpy="0 0 -1.745329252" />
+    <parent link="B1_frame" />
+    <child link="B2_frame" />
+    <axis xyz="0 0 1" />
+    <limit lower="-0.2314193399328539" upper="1.0027932596532496" effort="1000" velocity="10" />
+  </joint>
+  <joint name="J3L" type="revolute">
+    <origin xyz="0.262 0 0.17" rpy="0 0 2.53072741539" />
+    <parent link="B2_frame" />
+    <child link="front_L_track" />
+    <axis xyz="0 0 1" />
+    <limit effort="1000" velocity="10" lower="-3.141592653589793" upper="3.141592653589793" />
+  </joint>
+  <joint name="J3R" type="revolute">
+    <origin xyz="0.262 0 -0.17" rpy="0 0 2.53072741539" />
+    <parent link="B2_frame" />
+    <child link="front_R_track" />
+    <axis xyz="0 0 1" />
+    <limit effort="1000" velocity="10" lower="-3.141592653589793" upper="3.141592653589793" />
+  </joint>
+  <joint name="J4" type="revolute">
+    <origin xyz="0 0 0" rpy="0 0 0.785398163397" />
+    <parent link="B1_frame" />
+    <child link="rear_magnet_switch_reference" />
+    <axis xyz="0 0 1" />
+    <limit effort="1000" velocity="10" lower="0" upper="1.5707963267948966" />
+  </joint>
+  <joint name="J5" type="revolute">
+    <origin xyz="0.262 0 0" rpy="0 0 2.53072741539" />
+    <parent link="B2_frame" />
+    <child link="front_magnet_switch_reference" />
+    <axis xyz="0 0 1" />
+    <limit effort="1000" velocity="10" lower="0" upper="1.5707963267948966" />
+  </joint>
+  <joint name="M1" type="continuous">
+    <origin xyz="0 0.08660254038 0" rpy="0 0 0" />
+    <parent link="rear_L_track" />
+    <child link="rear_L_drive_reference" />
+    <axis xyz="0 0 1" />
+    <limit effort="1000" velocity="10" />
+  </joint>
+  <joint name="M2" type="continuous">
+    <origin xyz="0 0.08660254038 0" rpy="0 0 0" />
+    <parent link="rear_R_track" />
+    <child link="rear_R_drive_reference" />
+    <axis xyz="0 0 1" />
+    <limit effort="1000" velocity="10" />
+  </joint>
+  <joint name="M3" type="continuous">
+    <origin xyz="0 0.08660254038 0" rpy="0 0 0" />
+    <parent link="front_L_track" />
+    <child link="front_L_drive_reference" />
+    <axis xyz="0 0 1" />
+    <limit effort="1000" velocity="10" />
+  </joint>
+  <joint name="M4" type="continuous">
+    <origin xyz="0 0.08660254038 0" rpy="0 0 0" />
+    <parent link="front_R_track" />
+    <child link="front_R_drive_reference" />
+    <axis xyz="0 0 1" />
+    <limit effort="1000" velocity="10" />
+  </joint>
+  <joint name="actuator_B_anchor_fixed" type="fixed">
+    <origin xyz="-0.1591826687 0.09084292149 0" rpy="0 0 0" />
+    <parent link="B1_frame" />
+    <child link="actuator_B_anchor" />
+  </joint>
+  <joint name="actuator_A_anchor_fixed" type="fixed">
+    <origin xyz="0.03845622831 0.008708811874 0" rpy="0 0 0" />
+    <parent link="B2_frame" />
+    <child link="actuator_A_anchor" />
+  </joint>
+</robot>

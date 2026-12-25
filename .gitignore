@@ -1,0 +1,23 @@
+# Python cache and local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+*.egg-info/
+
+# Local development output
+*.log
+*.npz
+
+# Vendor SDK package and copied reference documents
+EYOU-RP-CANFD-20261224/
+EYOU-RP-CANFD-20261224.zip
+docs/EYOU-RP/
+docs.zip
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
